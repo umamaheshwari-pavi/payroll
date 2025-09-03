@@ -1,0 +1,16 @@
+.section-divider {
+  width: 180px;
+  margin: 10px auto 30px;
+  border: 1px solid #c0a98f;
+}
+
+.work-box {
+  border: 1px solid #194240;
+  border-radius: 10px;
+  transition: all 0.3s ease-in-out;
+}
+
+.work-box:hover {
+  box-shadow: 4px 4px 8px rgba(146, 108, 81, 0.8);
+  transform: translateY(-4px);
+}

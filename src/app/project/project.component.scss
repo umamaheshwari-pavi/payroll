@@ -1,0 +1,35 @@
+.project-card {
+  background: #fffef5;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.project-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  transform: translateY(-3px);
+}
+
+.project-card img {
+  max-height: 140px;
+  object-fit: contain;
+  border-radius: 5px;
+  padding: 10px;
+}
+
+.project-card .card-title {
+  color: #d35400;
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+}
+
+.project-card .card-text {
+  font-size: 0.9rem;
+  color: #444;
+}
+
+.section-divider {
+  width: 180px;
+  margin: 10px auto 30px;
+  border: 1px solid #c0a98f;
+}

@@ -1,0 +1,47 @@
+.skills-section {
+  font-family: 'Segoe UI', sans-serif;
+  color: #2d1e1b;
+}
+
+.text-brown {
+  color: #5a3c2d;
+}
+
+.skill-card {
+  background-color: #f9f1e7;
+  border-radius: 15px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: default;
+}
+
+.skill-card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 6px 18px rgba(122, 90, 63, 0.25);
+}
+
+.skill-card .card-title {
+  color: #5a2e17;
+  transition: color 0.3s ease, letter-spacing 0.3s ease;
+}
+
+.skill-card:hover .card-title {
+  color: #d35400;
+  letter-spacing: 1px;
+}
+
+.skill-card .card-text {
+  color: #4b3c2d;
+  transition: transform 0.3s ease;
+}
+
+.skill-card:hover .card-text {
+  transform: translateX(5px);
+}
+
+.conclusion-item {
+  background-color: #f3e5cd;
+  padding: 12px 20px;
+  border-radius: 12px;
+  line-height: 1.6;
+  word-spacing: 0.05cm;
+}

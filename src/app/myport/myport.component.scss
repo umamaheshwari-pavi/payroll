@@ -1,0 +1,19 @@
+a {
+  text-decoration: none;
+  color: magenta;
+}
+
+.mycolor {
+  background-color: rgb(91, 70, 84);
+  color: magenta;
+}
+
+.mycolor a {
+  color: white;
+}
+
+.mycolor a:hover,
+.mycolor:hover a {
+  color: black;  
+  text-decoration: none;
+}
